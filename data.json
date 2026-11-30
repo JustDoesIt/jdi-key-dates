@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T11:00:23Z",
+ "updated": "2026-11-30T15:21:54Z",
  "projects": [
   {
    "id": "129-143-bournehall-avenue-setup--all",
@@ -1143,13 +1143,13 @@
    "id": "83-85-queens-gate-setup",
    "site": "83-85 Queens Gate",
    "sheet": "setup",
-   "issued": "23/11/26",
+   "issued": "30/11/26",
    "elevations": "All",
    "prepared_by": "Faye Bartolo",
-   "reason_for_change": "Dates from welfare on moved 2 working days later. JDI survey removed. Surveyor survey 10/12 to the front; rear too if ready, timber only. DOFF the rear added, starting 14/12.",
+   "reason_for_change": "Dates from welfare on moved 2 working days later. JDI survey 10/12 by Luke: timber repairs, wet works and pipe repairs. Surveyor survey 11/12 or 14/12, Luke to pick. DOFF the rear 07/12 to 18/12, sample 07/12.",
    "source": "JDI-Project-Set-Up-Key-Dates-Externals - 83-85 QGT - Draft.pdf",
-   "source_modified": "2026-11-24T04:26:44Z",
-   "source_client_modified": "2026-11-23T19:01:07Z",
+   "source_modified": "2026-11-30T14:44:36Z",
+   "source_client_modified": "2026-11-30T14:44:30Z",
    "page": 1,
    "rows": [
     {
@@ -1307,9 +1307,9 @@
      "label": "JDI survey",
      "sug_start": "08/12",
      "sug_complete": "08/12",
-     "adj_start": "",
-     "adj_complete": "",
-     "comment": "Removed",
+     "adj_start": "10/12",
+     "adj_complete": "10/12",
+     "comment": "Luke: timber, wet works, pipes",
      "confirmed": false
     },
     {
@@ -1317,9 +1317,9 @@
      "label": "Surveyor survey",
      "sug_start": "09/12",
      "sug_complete": "09/12",
-     "adj_start": "10/12",
-     "adj_complete": "10/12",
-     "comment": "Front. Rear if ready, timber only",
+     "adj_start": "11/12",
+     "adj_complete": "11/12",
+     "comment": "11/12 or 14/12, Luke to pick",
      "confirmed": false
     },
     {
@@ -1327,13 +1327,23 @@
      "label": "DOFF the rear",
      "sug_start": "14/12",
      "sug_complete": "",
+     "adj_start": "07/12",
+     "adj_complete": "18/12",
+     "comment": "Rear elevation",
+     "confirmed": false
+    },
+    {
+     "n": 19,
+     "label": "DOFF sample",
+     "sug_start": "07/12",
+     "sug_complete": "07/12",
      "adj_start": "",
      "adj_complete": "",
      "comment": "Rear elevation",
      "confirmed": false
     }
    ],
-   "extracted_at": "2026-11-24T05:22:03Z"
+   "extracted_at": "2026-11-30T15:21:51Z"
   },
   {
    "id": "hillcourt-34-highgate-west-hill-completion",
