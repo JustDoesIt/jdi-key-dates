@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:21:30Z",
+ "updated": "2026-12-01T16:22:03Z",
  "projects": [
   {
    "id": "129-143-bournehall-avenue-setup--all",
@@ -1160,7 +1160,7 @@
      "adj_start": "",
      "adj_complete": "",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 2,
@@ -1170,7 +1170,7 @@
      "adj_start": "",
      "adj_complete": "",
      "comment": "Front Elevation",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 3,
@@ -1180,7 +1180,7 @@
      "adj_start": "",
      "adj_complete": "",
      "comment": "Rear Elevation and Bridge",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 4,
@@ -1190,7 +1190,7 @@
      "adj_start": "",
      "adj_complete": "",
      "comment": "Chimneys",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 5,
@@ -1200,7 +1200,7 @@
      "adj_start": "",
      "adj_complete": "",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 6,
@@ -1230,7 +1230,7 @@
      "adj_start": "03/12",
      "adj_complete": "",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 9,
@@ -1250,7 +1250,7 @@
      "adj_start": "03/12",
      "adj_complete": "09/12",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 11,
@@ -1260,7 +1260,7 @@
      "adj_start": "03/12",
      "adj_complete": "",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 12,
@@ -1270,7 +1270,7 @@
      "adj_start": "03/12",
      "adj_complete": "",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 13,
@@ -1290,7 +1290,7 @@
      "adj_start": "09/12",
      "adj_complete": "09/12",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 15,
@@ -1300,7 +1300,7 @@
      "adj_start": "09/12",
      "adj_complete": "10/12",
      "comment": "",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 16,
@@ -1310,7 +1310,7 @@
      "adj_start": "14/12",
      "adj_complete": "14/12",
      "comment": "Luke: timber, wet works, pipes",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 17,
@@ -1320,7 +1320,7 @@
      "adj_start": "14/12",
      "adj_complete": "14/12",
      "comment": "11/12 or 14/12, Luke to pick",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 18,
@@ -1330,7 +1330,7 @@
      "adj_start": "07/12",
      "adj_complete": "14/12",
      "comment": "Rear elevation",
-     "confirmed": false
+     "confirmed": true
     },
     {
      "n": 19,
@@ -1340,7 +1340,7 @@
      "adj_start": "",
      "adj_complete": "",
      "comment": "Rear elevation",
-     "confirmed": false
+     "confirmed": true
     }
    ],
    "extracted_at": "2026-12-01T09:21:27Z"
