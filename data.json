@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:21:54Z",
+ "updated": "2026-12-01T08:22:07Z",
  "projects": [
   {
    "id": "129-143-bournehall-avenue-setup--all",
@@ -1140,7 +1140,7 @@
    "extracted_at": "2026-10-03T06:03:32Z"
   },
   {
-   "id": "83-85-queens-gate-setup",
+   "id": "83-85-queens-gate-setup--jdi-project-set-up-key-dates-externals-83-85-qgt-draft",
    "site": "83-85 Queens Gate",
    "sheet": "setup",
    "issued": "30/11/26",
@@ -1344,6 +1344,212 @@
     }
    ],
    "extracted_at": "2026-11-30T15:21:51Z"
+  },
+  {
+   "id": "83-85-queens-gate-setup--jdi-project-set-up-key-dates-externals-83-85-qgt-draft-copy",
+   "site": "83-85 Queens Gate",
+   "sheet": "setup",
+   "issued": "30/11/26",
+   "elevations": "All",
+   "prepared_by": "Faye Bartolo",
+   "reason_for_change": "Dates from welfare on moved 2 working days later. JDI survey 10/12 by Luke: timber repairs, wet works and pipe repairs. Surveyor survey 11/12 or 14/12, Luke to pick. DOFF the rear 07/12 to 18/12, sample 07/12.",
+   "source": "JDI-Project-Set-Up-Key-Dates-Externals - 83-85 QGT - Draft copy.pdf",
+   "source_modified": "2026-12-01T08:08:38Z",
+   "source_client_modified": "2026-12-01T08:08:35Z",
+   "page": 1,
+   "rows": [
+    {
+     "n": 1,
+     "label": "Lay protection and pre-scaffold tasks",
+     "sug_start": "13/11",
+     "sug_complete": "13/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 2,
+     "label": "Scaffold erect (inspect on completion)",
+     "sug_start": "16/11",
+     "sug_complete": "20/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "Front Elevation",
+     "confirmed": false
+    },
+    {
+     "n": 3,
+     "label": "Scaffold erect (inspect on completion)",
+     "sug_start": "23/11",
+     "sug_complete": "30/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "Rear Elevation and Bridge",
+     "confirmed": false
+    },
+    {
+     "n": 4,
+     "label": "Scaffold erect (inspect on completion)",
+     "sug_start": "30/11",
+     "sug_complete": "30/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "Chimneys",
+     "confirmed": false
+    },
+    {
+     "n": 5,
+     "label": "Alarm installed",
+     "sug_start": "16/11",
+     "sug_complete": "16/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 6,
+     "label": "Gantry",
+     "sug_start": "17/11",
+     "sug_complete": "17/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 7,
+     "label": "Welfare set up",
+     "sug_start": "18/11",
+     "sug_complete": "19/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 8,
+     "label": "Toilet on site",
+     "sug_start": "18/11",
+     "sug_complete": "18/11",
+     "adj_start": "03/12",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 9,
+     "label": "Electrician for site power",
+     "sug_start": "20/11",
+     "sug_complete": "20/11",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 10,
+     "label": "Enabling works",
+     "sug_start": "01/12",
+     "sug_complete": "03/12",
+     "adj_start": "03/12",
+     "adj_complete": "09/12",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 11,
+     "label": "Start painting prep",
+     "sug_start": "04/12",
+     "sug_complete": "04/12",
+     "adj_start": "03/12",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 12,
+     "label": "Start fixed items work",
+     "sug_start": "04/12",
+     "sug_complete": "04/12",
+     "adj_start": "03/12",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 13,
+     "label": "Survey extent of works",
+     "sug_start": "04/12",
+     "sug_complete": "04/12",
+     "adj_start": "03/12",
+     "adj_complete": "09/12",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 14,
+     "label": "JDI initial walk over (2–3 days after scaffold complete)",
+     "sug_start": "02/12",
+     "sug_complete": "02/12",
+     "adj_start": "09/12",
+     "adj_complete": "09/12",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 15,
+     "label": "Send the schedules to the surveyor",
+     "sug_start": "07/12",
+     "sug_complete": "07/12",
+     "adj_start": "09/12",
+     "adj_complete": "10/12",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 16,
+     "label": "JDI survey",
+     "sug_start": "08/12",
+     "sug_complete": "08/12",
+     "adj_start": "14/12",
+     "adj_complete": "14/12",
+     "comment": "Luke: timber, wet works, pipes",
+     "confirmed": false
+    },
+    {
+     "n": 17,
+     "label": "Surveyor survey",
+     "sug_start": "09/12",
+     "sug_complete": "09/12",
+     "adj_start": "14/12",
+     "adj_complete": "14/12",
+     "comment": "11/12 or 14/12, Luke to pick",
+     "confirmed": false
+    },
+    {
+     "n": 18,
+     "label": "DOFF the rear",
+     "sug_start": "14/12",
+     "sug_complete": "",
+     "adj_start": "07/12",
+     "adj_complete": "14/12",
+     "comment": "Rear elevation",
+     "confirmed": false
+    },
+    {
+     "n": 19,
+     "label": "DOFF sample",
+     "sug_start": "07/12",
+     "sug_complete": "07/12",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "Rear elevation",
+     "confirmed": false
+    }
+   ],
+   "extracted_at": "2026-12-01T08:22:05Z"
   },
   {
    "id": "hillcourt-34-highgate-west-hill-completion",
