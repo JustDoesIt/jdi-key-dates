@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:21:39Z",
+ "updated": "2026-12-21T17:21:33Z",
  "projects": [
   {
    "id": "129-143-bournehall-avenue-setup--all",
@@ -690,6 +690,82 @@
     }
    ],
    "extracted_at": "2026-11-27T11:00:20Z"
+  },
+  {
+   "id": "35-37-cranley-gardens-setup",
+   "site": "35–37 Cranley Gardens",
+   "sheet": "setup",
+   "issued": "21/12/2026",
+   "elevations": "All",
+   "prepared_by": "",
+   "reason_for_change": "",
+   "source": "PROJECT SET UP KEY DATES 35-37 CRANLEY GARDENS (INTERNALS) - DRAFT.pdf",
+   "source_modified": "2026-12-21T16:24:58Z",
+   "source_client_modified": "2026-12-21T11:52:21Z",
+   "page": 1,
+   "rows": [
+    {
+     "n": 1,
+     "label": "Lay protection, common parts",
+     "sug_start": "11/01",
+     "sug_complete": "11/01",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 2,
+     "label": "Welfare set up",
+     "sug_start": "11/01",
+     "sug_complete": "11/01",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    },
+    {
+     "n": 3,
+     "label": "Toilet on site",
+     "sug_start": "11/01",
+     "sug_complete": "11/01",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "By the basement steps, if the hire firm agrees",
+     "confirmed": false
+    },
+    {
+     "n": 4,
+     "label": "Door survey, every flat",
+     "sug_start": "11/01",
+     "sug_complete": "15/01",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "Mon 11 Jan; other times to Fri 15 Jan",
+     "confirmed": false
+    },
+    {
+     "n": 5,
+     "label": "Order the door parts",
+     "sug_start": "12/01",
+     "sug_complete": "15/01",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "After each door is measured",
+     "confirmed": false
+    },
+    {
+     "n": 6,
+     "label": "Start of works",
+     "sug_start": "18/01",
+     "sug_complete": "18/01",
+     "adj_start": "",
+     "adj_complete": "",
+     "comment": "",
+     "confirmed": false
+    }
+   ],
+   "extracted_at": "2026-12-21T17:21:30Z"
   },
   {
    "id": "41-handforth-road-completion",
