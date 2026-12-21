@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-09T06:25:03Z",
- "checked": "2026-12-14T06:21:13Z",
+ "updated": "2026-12-21T06:20:59Z",
+ "checked": "2026-12-21T06:20:59Z",
  "orders": [
   {
    "site": "1 Nevern Square",
@@ -261,16 +261,6 @@
    "source": "61-82 Cambridge Mansions - LUK Scaffolding Ltd.pdf",
    "source_modified": "2024-05-21T09:06:46Z",
    "source_client_modified": "2024-05-21T09:06:40Z"
-  },
-  {
-   "site": "68-69 Upper Street, Islington, London, N1 0NY",
-   "scaffolder": "AGA Scaffolding",
-   "erect_days": 5.0,
-   "dismantle_days": 4.0,
-   "order_date": "30/11/2023",
-   "source": "68-69 Upper Street - AGA Scaffolding Ltd.pdf",
-   "source_modified": "2023-12-18T13:08:54Z",
-   "source_client_modified": "2023-12-18T13:08:49Z"
   },
   {
    "site": "8 Nevern Road,",
